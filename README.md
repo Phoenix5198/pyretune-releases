@@ -18,9 +18,11 @@ Canal oficial de lanzamientos binarios de **PyreTune** para **Windows** y **Andr
 
 PyreTune consulta automáticamente la API pública de GitHub Releases de este repositorio para avisarte cuando haya una nueva versión disponible.
 
-## Comunidad oficial
+## Comunidad oficial y contacto
 
-Únete al grupo de [Telegram](https://t.me/+JFEn5jT-FohlZTYx) para soporte, novedades y sugerencias.
+- **Grupo de Telegram:** [Unirse al grupo PyreTune](https://t.me/+JFEn5jT-FohlZTYx) *(soporte, novedades y sugerencias)*
+- **Asistente 24/7:** `@PyreTuneOficialBot`
+- **Correo oficial:** `pyretune@gmail.com`
 
 ---
 
