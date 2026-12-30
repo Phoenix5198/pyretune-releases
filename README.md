@@ -4,6 +4,7 @@ Canal oficial de lanzamientos binarios de **PyreTune** para **Windows** y **Andr
 
 [![Último Lanzamiento](https://img.shields.io/github/v/release/Phoenix5198/pyretune-releases?label=%C3%9Altima%20versi%C3%B3n&style=for-the-badge&color=00d4ff&labelColor=0D1018)](https://github.com/Phoenix5198/pyretune-releases/releases/latest)
 [![Apoyar](https://img.shields.io/badge/Apoyar-Binance%20Pay%20%7C%20USDT-F0B90B?style=for-the-badge&logo=binance&logoColor=0B0E17)](#apoyar-el-proyecto)
+[![Telegram](https://img.shields.io/badge/Comunidad-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0D1018)](https://t.me/+JFEn5jT-FohlZTYx)
 
 > **Nota:** Este repositorio público contiene únicamente los instaladores y paquetes binarios publicados en la sección de **Releases** junto con sus sumas de verificación SHA-256. No contiene código fuente ni claves.
 
@@ -16,6 +17,10 @@ Canal oficial de lanzamientos binarios de **PyreTune** para **Windows** y **Andr
 ## Actualizaciones automáticas
 
 PyreTune consulta automáticamente la API pública de GitHub Releases de este repositorio para avisarte cuando haya una nueva versión disponible.
+
+## Comunidad oficial
+
+Únete al grupo de [Telegram](https://t.me/+JFEn5jT-FohlZTYx) para soporte, novedades y sugerencias.
 
 ---
 
